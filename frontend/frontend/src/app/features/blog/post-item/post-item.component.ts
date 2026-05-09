@@ -1,5 +1,3 @@
-// ===== Cours 3 - Composants : @Input / @Output / EventEmitter =====
-// ===== Cours 4 - Directives : [ngClass]                        =====
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { DatePipe, NgClass } from '@angular/common';

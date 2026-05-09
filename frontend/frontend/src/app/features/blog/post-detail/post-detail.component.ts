@@ -1,4 +1,3 @@
-// ===== Cours 3 - Composants  |  Cours 6 - Signals  |  Cours 9 - HTTP Client =====
 import { Component, OnInit, inject, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { DatePipe } from '@angular/common';

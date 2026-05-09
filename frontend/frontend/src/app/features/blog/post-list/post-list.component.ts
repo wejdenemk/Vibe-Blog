@@ -1,6 +1,3 @@
-// ===== Cours 3 - Composants  |  Cours 6 - Signals : computed()            =====
-// ===== Cours 8 - Forms : [(ngModel)] template-driven (barre de recherche) =====
-// ===== Communication parent → enfant via @Input / enfant → parent via @Output =====
 import { Component, OnInit, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';

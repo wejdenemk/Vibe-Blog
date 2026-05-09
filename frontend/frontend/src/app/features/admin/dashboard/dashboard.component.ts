@@ -1,4 +1,3 @@
-// ===== Cours 6 - Signals : computed()  |  Cours 3 - Composants =====
 import { Component, OnInit, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { DatePipe } from '@angular/common';

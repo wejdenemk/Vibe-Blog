@@ -1,4 +1,3 @@
-// ===== Cours 7 - Routing : canDeactivate guard =====
 // Empêche de quitter un formulaire avec des modifications non sauvegardées
 import { CanDeactivateFn } from '@angular/router';
 

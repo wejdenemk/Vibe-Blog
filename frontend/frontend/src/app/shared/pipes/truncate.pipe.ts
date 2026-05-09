@@ -1,4 +1,3 @@
-// ===== Cours 3 - Pipes personnalisés =====
 import { Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({ name: 'truncate', standalone: true })

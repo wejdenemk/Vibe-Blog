@@ -1,4 +1,3 @@
-// ===== Cours 3 - Pipes personnalisés : transformer une valeur dans le template =====
 import { Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({ name: 'status', standalone: true })

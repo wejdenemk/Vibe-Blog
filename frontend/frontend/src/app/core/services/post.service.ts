@@ -1,4 +1,3 @@
-// ===== Cours 5 - Services & DI  |  Cours 6 - Signals  |  Cours 9 - HTTP Client =====
 import { Injectable, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { tap } from 'rxjs/operators';
@@ -10,7 +9,6 @@ export class PostService {
 
   private readonly API = 'http://localhost:3000/api/posts';
 
-  // Signals d'état global partagé entre composants
   posts = signal<Post[]>([]);
   loading = signal(false);
 

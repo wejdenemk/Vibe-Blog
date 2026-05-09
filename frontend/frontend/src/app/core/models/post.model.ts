@@ -1,5 +1,3 @@
-// ===== Cours 2 - TypeScript : interfaces =====
-
 export interface Post {
   id: number;
   title: string;

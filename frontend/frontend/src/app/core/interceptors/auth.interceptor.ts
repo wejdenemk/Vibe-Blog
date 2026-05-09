@@ -1,4 +1,3 @@
-// ===== Cours 9 - HTTP Client : Intercepteurs =====
 import { HttpInterceptorFn } from '@angular/common/http';
 import { inject } from '@angular/core';
 import { AuthService } from '../services/auth.service';

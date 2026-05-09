@@ -1,4 +1,3 @@
-// ===== Cours 5 - Services & DI  |  Cours 6 - Signals : signal, computed, effect =====
 import { Injectable, computed, effect, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';

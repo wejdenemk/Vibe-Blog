@@ -1,4 +1,3 @@
-// ===== Cours 7 - Routing : lazy loading + canActivate + canDeactivate =====
 import { Routes } from '@angular/router';
 import { authGuard }    from './core/guards/auth.guard';
 import { adminGuard }   from './core/guards/admin.guard';
@@ -27,7 +26,7 @@ export const routes: Routes = [
   },
   {
     path: 'admin',
-    canActivate: [authGuard, adminGuard],  // bloque si non connecté ou non admin
+    canActivate: [authGuard, adminGuard],
     children: [
       {
         path: '',
@@ -36,13 +35,13 @@ export const routes: Routes = [
       },
       {
         path: 'posts/new',
-        canDeactivate: [unsavedGuard],     // alerte si on quitte sans sauvegarder
+        canDeactivate: [unsavedGuard],
         loadComponent: () =>
           import('./features/admin/post-form/post-form.component').then(m => m.PostFormComponent),
       },
       {
         path: 'posts/:id/edit',
-        canDeactivate: [unsavedGuard],     // alerte si on quitte sans sauvegarder
+        canDeactivate: [unsavedGuard],
         loadComponent: () =>
           import('./features/admin/post-form/post-form.component').then(m => m.PostFormComponent),
       },

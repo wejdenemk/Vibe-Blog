@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Backend — secrets and local DB (created at runtime)
+backend/backend/.env
+backend/backend/blog.db
+
+# Frontend — Angular build output
+frontend/frontend/dist/
+frontend/frontend/.angular/
+
+# Logs and OS noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE (optional — uncomment if you prefer not to commit editor settings)
+# .vscode/
+# .idea/

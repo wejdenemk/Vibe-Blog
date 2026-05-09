@@ -1,4 +1,3 @@
-// ===== Cours 8 - Forms : Reactive Forms  |  Cours 6 - Signals =====
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';

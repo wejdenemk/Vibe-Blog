@@ -1,4 +1,3 @@
-// ===== Cours 1 - Introduction : configuration de l'application standalone =====
 import { LOCALE_ID, ApplicationConfig } from '@angular/core';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
 import { provideHttpClient, withInterceptors } from '@angular/common/http';

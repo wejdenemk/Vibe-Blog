@@ -1,5 +1,3 @@
-// ===== Cours 8 - Forms : Reactive Forms + FormArray          =====
-// ===== Cours 7 - Routing : canDeactivate (HasUnsavedChanges) =====
 import { Component, OnInit, inject, signal } from '@angular/core';
 import { FormArray, FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';

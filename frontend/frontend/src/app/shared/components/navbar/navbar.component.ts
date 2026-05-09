@@ -1,4 +1,3 @@
-// ===== Cours 3 - Composants  |  Cours 7 - Routing : RouterLink =====
 import { Component, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { AuthService } from '../../../core/services/auth.service';
